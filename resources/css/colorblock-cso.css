@@ -1,0 +1,396 @@
+@layer components {
+    .cb-heading {
+        color: #23150B;
+        letter-spacing: -0.025em;
+    }
+
+    /* Alert Sukses & Peringatan Flat */
+    .cb-alert-success {
+        background: #EDF277;
+        color: #23150B;
+        border-radius: 22px;
+    }
+
+    .cb-alert-warning {
+        background: #FFE8D6;
+        color: #23150B;
+        border-radius: 22px;
+    }
+
+    /* Backdrop Modal Blur Gelap (Anti Menyatu) */
+    .cb-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: rgba(24, 13, 6, 0.80);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+    }
+
+    /* Kartu Statistik Color-Block */
+    .cb-stat-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 26px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 158px;
+        transition: transform 0.16s ease;
+    }
+
+    a.cb-stat-card:hover {
+        transform: translateY(-2px);
+    }
+
+    .cb-card-stone {
+        background: #EFECE6;
+        color: #23150B;
+    }
+
+    .cb-card-orange {
+        background: #EC6907;
+        color: #FFFFFF;
+    }
+
+    .cb-card-orange::after {
+        content: "";
+        position: absolute;
+        width: 96px;
+        height: 96px;
+        border-radius: 9999px;
+        background: #C85504;
+        bottom: -36px;
+        right: -24px;
+    }
+
+    .cb-card-dark {
+        background: #23150B;
+        color: #FFFFFF;
+    }
+
+    .cb-card-dark::after {
+        content: "";
+        position: absolute;
+        width: 92px;
+        height: 92px;
+        border-radius: 9999px;
+        background: #3B281B;
+        bottom: -34px;
+        right: -22px;
+    }
+
+    /* Tombol Lingkaran Tipis */
+    .cb-circle-btn {
+        width: 34px;
+        height: 34px;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 10;
+    }
+
+    .cb-circle-outline {
+        border: 1.5px solid #D7CFC4;
+        background: #F9F7F4;
+        color: #23150B;
+    }
+
+    /* Tombol Pill Flat */
+    .cb-btn-orange {
+        background: #EC6907;
+        color: #FFFFFF;
+        border-radius: 9999px;
+        transition: filter 0.15s ease, transform 0.12s ease;
+    }
+
+    .cb-btn-orange:hover:not(:disabled) {
+        filter: brightness(1.05);
+        transform: translateY(-1px);
+    }
+
+    .cb-btn-dark {
+        background: #23150B;
+        color: #EDF277;
+        border-radius: 9999px;
+        transition: filter 0.15s ease, transform 0.12s ease;
+    }
+
+    .cb-btn-dark:hover:not(:disabled) {
+        filter: brightness(1.12);
+        transform: translateY(-1px);
+    }
+
+    .cb-btn-lime {
+        background: #EDF277;
+        color: #23150B;
+        border-radius: 9999px;
+        transition: filter 0.15s ease, transform 0.12s ease;
+    }
+
+    .cb-btn-lime:hover:not(:disabled) {
+        filter: brightness(1.04);
+        transform: translateY(-1px);
+    }
+
+    .cb-btn-stone {
+        background: #EFECE6;
+        color: #23150B;
+        border-radius: 9999px;
+        transition: background 0.15s ease;
+    }
+
+    .cb-btn-stone:hover:not(:disabled) {
+        background: #E2DDD4;
+    }
+
+    .cb-btn-danger {
+        background: #FEE2E2;
+        color: #B91C1C;
+        border: 1.5px solid #FCA5A5;
+        border-radius: 9999px;
+        transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+    }
+
+    .cb-btn-danger:hover:not(:disabled) {
+        background: #DC2626;
+        border-color: #DC2626;
+        color: #FFFFFF;
+        transform: translateY(-1px);
+    }
+
+    .cb-btn-wa {
+        background: #16A34A;
+        color: #FFFFFF;
+        border-radius: 9999px;
+        transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .cb-btn-wa:hover:not(:disabled) {
+        background: #15803D;
+        transform: translateY(-1px);
+    }
+
+    /* Tombol Bukti Pill */
+    .cb-proof-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: #23150B;
+        color: #EDF277;
+        padding: 7px 14px;
+        border-radius: 9999px;
+        font-size: 11px;
+        font-weight: 800;
+        transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .cb-proof-btn:hover {
+        filter: brightness(1.12);
+        transform: translateY(-1px);
+    }
+
+    /* Panel Utama Oranye #EC6907 */
+    .cb-orange-panel {
+        background: #EC6907;
+        border-radius: 30px;
+        color: #FFFFFF;
+    }
+
+    /* Pill Tag Flat */
+    .cb-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 12px;
+        border-radius: 9999px;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+    }
+
+    .cb-pill-lime   { background: #EDF277; color: #23150B; }
+    .cb-pill-peach  { background: #FFD1B0; color: #23150B; }
+    .cb-pill-white  { background: #EFECE6; color: #23150B; }
+    .cb-pill-dark   { background: #23150B; color: #FFFFFF; }
+    .cb-pill-sky    { background: #BAE6FD; color: #0C4A6E; }
+    .cb-pill-purple { background: #E9D5FF; color: #4C1D95; }
+    .cb-pill-green  { background: #BBF7D0; color: #14532D; }
+
+    /* Select Filter Flat Pill */
+    .cb-select {
+        background: #EFECE6;
+        color: #23150B;
+        border: 1.5px solid #D7CFC4;
+        border-radius: 9999px;
+        transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .cb-select:focus {
+        outline: none;
+        border-color: #EC6907;
+        background: #FFFFFF;
+    }
+
+    /* Tabel Berjarak -> Tiap Baris Jadi Kartu Terang (#F9F7F4) */
+    .cb-task-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 10px;
+    }
+
+    .cb-task-table thead th {
+        color: #FFF3E8;
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.09em;
+        padding: 6px 18px 8px;
+        border: none;
+    }
+
+    .cb-task-table tbody tr td {
+        background: #F9F7F4;
+        color: #23150B;
+        padding: 15px 18px;
+        vertical-align: middle;
+        border: none;
+        transition: background-color 0.15s ease;
+    }
+
+    .cb-task-table tbody tr:hover td {
+        background: #FFF2E6;
+    }
+
+    .cb-task-table tbody tr td:first-child {
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+    }
+
+    .cb-task-table tbody tr td:last-child {
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    /* Override warna teks pada <td> langsung */
+    .cb-task-table tbody tr td.text-white,
+    .cb-task-table tbody tr td.text-white\/95,
+    .cb-task-table tbody tr td.text-white\/60,
+    .cb-task-table tbody tr td.text-\[\#FFF3E8\] {
+        color: #23150B !important;
+    }
+
+    .cb-task-table tbody tr td.text-\[\#FFE4CC\] {
+        color: #7A6B5E !important;
+    }
+
+    .cb-task-table tbody tr td.text-\[\#EDF277\] {
+        color: #EC6907 !important;
+    }
+
+    .cb-task-table tbody tr td.text-white\/50 {
+        color: #9C8E82 !important;
+    }
+
+    /* Override warna teks di dalam elemen anak <td> */
+    .cb-task-table tbody tr td .text-white,
+    .cb-task-table tbody tr td .text-white\/95,
+    .cb-task-table tbody tr td .text-white\/60,
+    .cb-task-table tbody tr td .text-\[\#FFF3E8\] {
+        color: #23150B !important;
+    }
+
+    .cb-task-table tbody tr td .text-\[\#FFE4CC\] {
+        color: #7A6B5E !important;
+    }
+
+    .cb-task-table tbody tr td .text-\[\#EDF277\] {
+        color: #EC6907 !important;
+    }
+
+    .cb-task-table tbody tr td .text-white\/50 {
+        color: #9C8E82 !important;
+    }
+
+    .cb-task-table tbody tr td .cb-btn-lime {
+        background: #23150B !important;
+        color: #EDF277 !important;
+    }
+
+    /* Modal & Kotak Informasi Flat Color-Block */
+    .cb-modal-card {
+        background: #F9F7F4;
+        border-radius: 30px;
+        color: #23150B;
+        border: 2px solid #E6E0D6;
+        box-shadow: 0 28px 70px rgba(24, 13, 6, 0.52);
+    }
+
+    .cb-info-box {
+        background: #EFECE6;
+        border: 1.5px solid #E2DBD0;
+        border-radius: 22px;
+    }
+
+    .cb-final-box {
+        background: #FFE8D6;
+        border: 1.5px solid #EC6907;
+        border-radius: 24px;
+    }
+
+    .cb-final-select {
+        background: #FFFFFF;
+        border: 1.5px solid #D7CFC4;
+        border-radius: 9999px;
+        color: #23150B;
+    }
+
+    .cb-final-select:focus {
+        outline: none;
+        border-color: #EC6907;
+    }
+
+    .cb-input {
+        background: #EFECE6;
+        border: 1.5px solid #D7CFC4;
+        border-radius: 16px;
+        color: #23150B;
+        transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .cb-input:focus {
+        outline: none;
+        background: #FFFFFF;
+        border-color: #EC6907;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cb-stat-card,
+    .cb-btn-orange,
+    .cb-btn-dark,
+    .cb-btn-lime,
+    .cb-btn-stone,
+    .cb-btn-danger,
+    .cb-btn-wa,
+    .cb-proof-btn,
+    .cb-select,
+    .cb-input,
+    .cb-task-table tbody tr td {
+        transition: none;
+    }
+
+    a.cb-stat-card:hover,
+    .cb-btn-orange:hover:not(:disabled),
+    .cb-btn-dark:hover:not(:disabled),
+    .cb-btn-lime:hover:not(:disabled),
+    .cb-btn-danger:hover:not(:disabled),
+    .cb-btn-wa:hover:not(:disabled),
+    .cb-proof-btn:hover {
+        transform: none;
+    }
+}

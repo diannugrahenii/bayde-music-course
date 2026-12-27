@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@import "./colorblock-cso.css";
+
+/* ==========================================
+   BAYDE SKEUOMORPHISM UI (STUDIO HARDWARE)
+   ========================================== */
+
+@layer components {
+    /* 1. Panel Kartu Timbul */
+    .skeuo-card {
+        background: linear-gradient(180deg, #FDFCFB 0%, #F4F1ED 100%);
+        border: 1px solid #E3DDD4;
+        border-top-color: #FFFFFF;
+        border-radius: 18px;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.95),
+            inset 0 -2px 4px rgba(45, 30, 15, 0.03),
+            0 10px 22px -12px rgba(45, 30, 15, 0.22),
+            0 2px 5px -1px rgba(45, 30, 15, 0.08);
+    }
+
+    /* 2. Header Tekstur Amp Tolex + Gradasi #EC6907 */
+    .skeuo-amp-orange {
+        background:
+            repeating-radial-gradient(
+                circle at 0 0,
+                rgba(255, 255, 255, 0.04) 0,
+                rgba(255, 255, 255, 0.04) 1px,
+                rgba(60, 16, 0, 0.05) 1px,
+                rgba(60, 16, 0, 0.05) 2.5px
+            ),
+            radial-gradient(circle at 86% 14%, rgba(255, 198, 76, 0.55) 0%, rgba(255, 152, 26, 0.18) 32%, rgba(236, 105, 7, 0) 62%),
+            radial-gradient(circle at 12% 94%, rgba(89, 23, 2, 0.72) 0%, rgba(122, 36, 4, 0.25) 36%, rgba(122, 36, 4, 0) 64%),
+            linear-gradient(135deg, #7A2404 0%, #C84B04 38%, #EC6907 72%, #FF9B19 100%);
+        border-bottom: 1px solid #8F3002;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 238, 212, 0.42),
+            inset 0 -3px 8px rgba(74, 18, 0, 0.32),
+            0 8px 18px -8px rgba(107, 33, 3, 0.42);
+    }
+
+    /* 3. Tombol Utama Fisik (#EC6907) */
+    .skeuo-btn-orange {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: linear-gradient(180deg, #FF8A2B 0%, #EC6907 58%, #CF5302 100%);
+        color: #FFFFFF;
+        font-weight: 700;
+        border: 1px solid #A84102;
+        border-radius: 12px;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 232, 204, 0.65),
+            inset 0 -2px 0 rgba(120, 42, 0, 0.35),
+            0 4px 0 #9E3B02,
+            0 8px 14px -6px rgba(158, 59, 2, 0.48);
+        transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+        cursor: pointer;
+    }
+
+    .skeuo-btn-orange:hover:not(:disabled) {
+        filter: brightness(1.04);
+    }
+
+    .skeuo-btn-orange:active:not(:disabled) {
+        transform: translateY(3px);
+        box-shadow:
+            inset 0 2px 4px rgba(105, 34, 0, 0.48),
+            0 1px 0 #9E3B02,
+            0 2px 5px -2px rgba(158, 59, 2, 0.4);
+    }
+
+    .skeuo-btn-orange:focus-visible {
+        outline: none;
+        box-shadow:
+            0 0 0 3px rgba(236, 105, 7, 0.35),
+            0 4px 0 #9E3B02;
+    }
+
+    .skeuo-btn-orange:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+        box-shadow: none;
+    }
+
+    /* 4. Tombol Sekunder / Item Menu Netral */
+    .skeuo-btn-neutral {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: linear-gradient(180deg, #FFFFFF 0%, #EFECE7 100%);
+        color: #334155;
+        font-weight: 700;
+        border: 1px solid #D5CEC4;
+        border-radius: 12px;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.95),
+            0 3px 0 #C7BEB2,
+            0 6px 10px -6px rgba(45, 30, 15, 0.2);
+        transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.15s ease, color 0.15s ease;
+        cursor: pointer;
+    }
+
+    .skeuo-btn-neutral:hover:not(:disabled) {
+        background: linear-gradient(180deg, #FFFBF5 0%, #FBEBD9 100%);
+        color: #9A3412;
+        border-color: #D9A773;
+    }
+
+    .skeuo-btn-neutral:active:not(:disabled) {
+        transform: translateY(2px);
+        box-shadow:
+            inset 0 2px 4px rgba(45, 30, 15, 0.12),
+            0 1px 0 #C7BEB2;
+    }
+
+    .skeuo-btn-neutral:focus-visible {
+        outline: none;
+        box-shadow:
+            0 0 0 3px rgba(236, 105, 7, 0.25),
+            0 3px 0 #C7BEB2;
+    }
+
+    .skeuo-btn-neutral:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+        box-shadow: none;
+    }
+
+    /* 5. Kolom Input Tenggelam (Slot Mixer) */
+    .skeuo-input {
+        background: #F1EEEA;
+        border: 1px solid #D9D4CC;
+        border-top-color: #C2BBB0;
+        border-bottom-color: #FFFFFF;
+        border-radius: 12px;
+        color: #1E293B;
+        box-shadow:
+            inset 0 2px 5px rgba(45, 30, 15, 0.12),
+            0 1px 0 rgba(255, 255, 255, 0.9);
+        transition: box-shadow 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .skeuo-input:focus {
+        outline: none;
+        background: #F8F6F3;
+        border-color: #EC6907;
+        box-shadow:
+            inset 0 2px 4px rgba(236, 105, 7, 0.12),
+            0 0 0 3px rgba(236, 105, 7, 0.2);
+    }
+
+    /* 6. Well / Wadah Tenggelam */
+    .skeuo-well {
+        background: linear-gradient(180deg, #E8E3DC 0%, #F5F2EE 100%);
+        border: 1px solid #CFC8BE;
+        box-shadow:
+            inset 0 2px 6px rgba(45, 30, 15, 0.16),
+            0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+
+    /* 7. Indikator Lampu LED Status */
+    .skeuo-led {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 9999px;
+        border: 1px solid rgba(0, 0, 0, 0.22);
+        flex-shrink: 0;
+    }
+
+    .skeuo-led-orange {
+        background: radial-gradient(circle at 35% 30%, #FFD6A1 0%, #FF8A2B 45%, #C94D00 100%);
+        box-shadow: 0 0 0 2px rgba(236, 105, 7, 0.18), 0 0 8px rgba(236, 105, 7, 0.72);
+    }
+
+    .skeuo-led-green {
+        background: radial-gradient(circle at 35% 30%, #D9F99D 0%, #22C55E 50%, #15803D 100%);
+        box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.18), 0 0 8px rgba(34, 197, 94, 0.65);
+    }
+
+    .skeuo-led-red {
+        background: radial-gradient(circle at 35% 30%, #FECACA 0%, #EF4444 50%, #B91C1C 100%);
+        box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.18), 0 0 8px rgba(239, 68, 68, 0.65);
+    }
+
+    /* 8. Badge Logam/Kapsul Cekung */
+    .skeuo-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: linear-gradient(180deg, #F6F3EE 0%, #EAE5DD 100%);
+        border: 1px solid #D5CEC4;
+        border-radius: 9999px;
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        color: #475569;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.9),
+            0 1px 2px rgba(45, 30, 15, 0.08);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skeuo-btn-orange,
+    .skeuo-btn-neutral,
+    .skeuo-input {
+        transition: none;
+    }
+}
